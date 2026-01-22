@@ -1,0 +1,7 @@
+{
+  "name": "Appliance Grader AI",
+  "description": "An intelligent appliance inspector that detects scratches, dents, and cosmetic damage using computer vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
